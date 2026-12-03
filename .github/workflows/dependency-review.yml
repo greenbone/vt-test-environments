@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 'Dependency Review'
-        uses: greenbone/actions/dependency-review@c28cd1740972049d898f7ea2cdd871a94bd9bd77 # v3.36.24
+        uses: greenbone/actions/dependency-review@b21086e6c90a12f4849cc988592f5378b397c764 # v3.36.25
