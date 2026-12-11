@@ -11,4 +11,4 @@ jobs:
       contents: write
     steps:
       - name: 'SBOM upload'
-        uses: greenbone/actions/sbom-upload@b21086e6c90a12f4849cc988592f5378b397c764 # v3.36.25
+        uses: greenbone/actions/sbom-upload@c4d699b2609de8ca3c95b8b13f1744d3f401f3e7 # v3.36.26
