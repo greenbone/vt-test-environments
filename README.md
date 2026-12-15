@@ -200,6 +200,7 @@ When done, the container can be stopped with `docker stop target`.
   - `3.20`
   - `3.21`
   - `3.22`
+  - `3.25`
   - `edge` (rolling release)
 
 #### Build
